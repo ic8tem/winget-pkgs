@@ -1,0 +1,16 @@
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.installer.1.6.0.schema.json
+PackageIdentifier: ic8tem.YA-GT
+PackageVersion: 1.4.0
+InstallerType: inno
+Scope: user
+InstallModes: [interactive, silent, silentWithProgress]
+UpgradeBehavior: install
+ProductCode: '{9C41D2A7-6B3E-4F18-8E52-1D7A3C9B0F64}_is1'
+ReleaseDate: 2026-12-22
+MinimumOSVersion: 10.0.0.0
+Installers:
+- Architecture: x64
+  InstallerUrl: https://github.com/ic8tem/ya-gt/releases/download/v1.4.0/YA-GT-1.4.0-windows-x64-setup.exe
+  InstallerSha256: AB39965AF972CB484E207D234BB78A0C78B172E15A61ACD594A29E97257F51BF
+ManifestType: installer
+ManifestVersion: 1.6.0

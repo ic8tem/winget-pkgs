@@ -1,0 +1,15 @@
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.installer.1.6.0.schema.json
+PackageIdentifier: ic8tem.YA-MS
+PackageVersion: 1.9.3
+InstallerType: inno
+Scope: user
+InstallModes: [interactive, silent, silentWithProgress]
+UpgradeBehavior: install
+ProductCode: '{7B1C2E55-9A3F-4C2B-9E4D-6A1F0C3B8D21}_is1'
+ReleaseDate: 2026-12-25
+Installers:
+- Architecture: x64
+  InstallerUrl: https://github.com/ic8tem/YA-MS/releases/download/v1.9.3/YA-MS-1.9.3-windows-x64-setup.exe
+  InstallerSha256: 82437A57FFF13AD2E06E08EC4469EE41E3F4EE4274C026FDB29E2395DD46D11F
+ManifestType: installer
+ManifestVersion: 1.6.0
